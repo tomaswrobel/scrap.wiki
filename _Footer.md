@@ -1,0 +1,1 @@
+Copyright &copy; Tomáš Wróbel 2023. All rights reserved. No copyright infringement intended.

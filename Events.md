@@ -31,9 +31,9 @@ These events are self-explanatory, responding to mouse actions within the bounds
 
 #### When message
 
-[[images/broadcast.png]]
+[[images/whenMessage.png]]
 
-This block is a powerful communication tool between different sprites or even the Stage itself. For instance, if you want one sprite to react to a mouse click on the Stage, the Stage can broadcast a message, and any sprite can listen for it. Broadcast message and wait is particularly useful when you want code to pause and wait for others to finish their tasks.
+This block is a powerful communication tool between different sprites or even the Stage itself. For instance, if you want one sprite to react to a mouse click on the Stage, the Stage can **broadcast a message**, and any sprite can listen for it. **Broadcast message and wait** is particularly useful when you want code to pause and wait for others to finish their tasks.
 
 [[images/broadcast.png]]
 
