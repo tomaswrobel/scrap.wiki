@@ -1,5 +1,3 @@
-# Welcome to the Scrap Wiki - Your Guide to Smooth Transition from Scratch to JavaScript!
-
 **Greetings, New Scrap Users!**
 
 We are thrilled to have you join the Scrap community, a vibrant space dedicated to making your journey from Scratch to JavaScript as smooth as possible. This Wiki is designed with you in mind, providing essential information, step-by-step guides, and useful tips to help you get started with Scrap. Here's what you need to know:
