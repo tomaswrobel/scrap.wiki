@@ -102,7 +102,7 @@ for (let i = 0; i < numberOfTimes; i++) {
 
 The **try** block is used for exception handling in Scrap. It encloses code that might throw an exception.
 
-[[images/try.png]]
+[[images/tryCatch.png]]
 
 ### Block Functionality
 
