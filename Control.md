@@ -1,116 +1,173 @@
-In the realm of coding, mastering control flow is like wielding a magic wand that enables you to shape your project's behavior and responses. In Scrap, you'll find a range of control flow tools that give you precise control over your code. Let's explore these fundamental concepts.
+## if Block
 
-## Conditional Statements: If, Else, Else If
-
-Conditional statements are your trusty companions when you need your code to make decisions based on specific conditions. In Scrap, these statements take the form of **if**, **else**, and **else if** blocks.
+The **if** block is your go-to tool for creating conditional statements in Scrap. It allows you to execute specific code blocks based on conditions. Here's how to use it:
 
 [[images/if.png]]
-[[images/else.png]]
 
-Now, let's examine some JavaScript examples:
+### Block Functionality
+
+The **if** block checks a specified condition, and if the condition evaluates to true, it executes the code within the block.
 
 ```javascript
-// If statement
 if (condition) {
-	// Code to execute if the condition is true
-}
-
-// If-else statement
-if (condition) {
-	// Code to execute if the condition is true
-} else {
-	// Code to execute if the condition is false
-}
-
-// If-else if-else statement
-if (condition1) {
-	// Code to execute if condition1 is true
-} else if (condition2) {
-	// Code to execute if condition1 is false and condition2 is true
-} else {
-	// Code to execute if both condition1 and condition2 are false
+	// Your code here
 }
 ```
 
-## Loops: While, Do...While, For (Repeat)
+## else Block
 
-Loops are essential when you want to repeat a set of instructions multiple times. In Scrap, you'll find the following loop constructs:
+The **else** block is used in conjunction with the **if** block to create conditional statements. When the condition in the **if** block is false, the code within the **else** block is executed.
 
-## While Loop
+[[images/else.png]]
 
-Repeats a block of code as long as a specified condition is true.
+### Block Functionality
+
+The **else** block executes its code if the condition in the preceding **if** block is false.
+
+```javascript
+if (condition) {
+	// Your code here
+} else {
+	// Code to execute if condition is false
+}
+```
+
+## else if Block
+
+To create more complex decision trees in Scrap, you can use the **else if** block. It allows you to add multiple conditions to be checked sequentially.
+
+[[images/elseif.png]]
+
+### Block Functionality
+
+The **else if** block lets you add additional conditions and code blocks to your decision-making process.
+
+```javascript
+if (condition1) {
+	// Your code here
+} else if (condition2) {
+	// Code to execute if condition1 is false and condition2 is true
+}
+```
+
+## while Block
+
+The **while** block is essential for creating loops in Scrap. It enables you to repeat a block of code as long as a specified condition remains true.
 
 [[images/while.png]]
 
+### Block Functionality
+
+The **while** block continually checks a condition. If the condition is true, it executes the enclosed code block.
+
 ```javascript
 while (condition) {
-	// Code to execute as long as the condition is true
+	// Your code here
 }
 ```
 
-Set the condition to **true** to create an infinite loop.
+## do ... while Block
 
-[[images/whileTrue.png]]
-
-## Do...While Loop
-
-Similar to the while loop, but it always executes the code block at least once before checking the condition.
+Similar to the **while** block, the **do ... while** block creates a loop. However, it guarantees that the code block runs at least once before checking the condition.
 
 [[images/doWhile.png]]
 
+### Block Functionality
+
+The **do ... while** block runs its code block first and then checks the condition for subsequent iterations.
+
 ```javascript
 do {
-	// Code to execute at least once, then checks the condition
+	// Your code here
 } while (condition);
 ```
 
-## For Loop (Repeat in Scrap)
+## repeat Block (Equivalent to for Loop)
 
-Repeats a block of code a specified number of times.
+In Scrap, the equivalent of a "for" loop is the **repeat** block. It allows you to specify the number of times you want a code block to repeat.
 
 [[images/for.png]]
 
+### Block Functionality
+
+The **repeat** block repeats its code block a specified number of times.
+
 ```javascript
-for (let i = 0; i < count; i++) {
-	// Code to repeat 'count' times
+for (let i = 0; i < numberOfTimes; i++) {
+	// Your code here
 }
 ```
 
-## Exception Handling: Try, Catch, Finally, and Throw
+## try Block
 
-Exception handling allows you to gracefully manage errors and unexpected situations in your code. Scrap incorporates **try**, **catch**, **finally**, and **throw** blocks for this purpose.
+The **try** block is used for exception handling in Scrap. It encloses code that might throw an exception.
 
-### JavaScript Exception Handling Examples
+[[images/try.png]]
+
+### Block Functionality
+
+The **try** block is your way of saying, "I'm going to attempt this code."
 
 ```javascript
 try {
-	// Code that may cause an exception
+	// Your code here
 } catch (error) {
-	// Code to handle the exception
+	// Code to handle the error
+}
+```
+
+Try blocks require a **catch** or **finally** block to handle the exception.
+
+## catch Block
+
+When an exception occurs within a **try** block, the **catch** block handles it. You can specify how to handle different types of exceptions within **catch** blocks.
+
+[[images/catch.png]]
+
+### Block Functionality
+
+The **catch** block defines what to do when a specific type of exception is thrown.
+
+```javascript
+try {
+	// Your code here
+} catch (error) {
+	// Code to handle specific error types
+}
+```
+
+## finally Block
+
+The **finally** block is used to execute code regardless of whether an exception was thrown. It's often employed for cleanup operations.
+
+[[images/finally.png]]
+
+### Block Functionality
+
+The **finally** block ensures that certain code executes no matter what happens within a **try** block.
+
+```javascript
+try {
+	// Your code here
+} catch (error) {
+	// Code to handle the error
 } finally {
-	// Code that runs whether there's an exception or not
-}
-
-try {
-	throw "This is a custom error message.";
-} catch (error) {
-	// Handle the custom error
+	// Cleanup code
 }
 ```
 
-[[images/tryCatch.png]]
+## throw Block
+
+The **throw** block allows you to generate custom exceptions when something unexpected happens in your code.
+
 [[images/throw.png]]
 
-Note that if you don't need a variable to store the error, you can omit it from the catch block.
+### Block Functionality
 
-[[images/tryCatchNoVar.png]]
+The **throw** block is your tool for creating and raising custom exceptions.
 
 ```javascript
-try {
-	// Code that may cause an exception
-} catch {
-	// Code to handle the exception
-}
+throw "This is a custom exception";
 ```
 
-Mastering control flow, as demonstrated with if/else/else if, loops, and exception handling, is essential for crafting robust and dynamic code in Scrap. Use these tools wisely to create complex interactions, handle errors gracefully, and iterate efficiently. Happy coding!
+With this comprehensive guide to control flow blocks in Scrap, you have the knowledge and tools to create responsive projects, handle errors gracefully, and iterate through code efficiently. Each block serves a unique purpose, empowering you to craft dynamic and reliable Scrap projects. So, let's dive into these control flow constructs, one block at a time, and explore their power in shaping your code!
