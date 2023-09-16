@@ -1,80 +1,86 @@
-# Navigating Control Flow in Scrap: if, while, try, and More
+In the realm of coding, mastering control flow is like wielding a magic wand that enables you to shape your project's behavior and responses. In Scrap, you'll find a range of control flow tools that give you precise control over your code. Let's explore these fundamental concepts.
 
-In the world of coding, control flow structures are the road signs that direct how your program behaves. In Scrap, these structures empower you to create dynamic and responsive projects. Let's explore some key control flow elements, and how they can be used to shape your code.
+## Conditional Statements: If, Else, Else If
 
-## Conditional Statements: if, else, and else if
+Conditional statements are your trusty companions when you need your code to make decisions based on specific conditions. In Scrap, these statements take the form of **if**, **else**, and **else if** blocks.
 
-Conditional statements are your decision-making tools in Scrap. They allow your program to take different paths based on specific conditions. Let's break down these key elements:
+[[images/if.png]]
+[[images/else.png]]
 
-### if Statement
-
-[[images/if.png]]]
-
-The `if` statement checks a condition and executes a block of code if that condition is true. If the condition is false, the code within the `if` block is skipped.
+Now, let's examine some JavaScript examples:
 
 ```javascript
+// If statement
+if (condition) {
+	// Code to execute if the condition is true
+}
+
+// If-else statement
 if (condition) {
 	// Code to execute if the condition is true
 } else {
 	// Code to execute if the condition is false
 }
-```
 
-### else and else if Statements
-
-[[images/else.png]]
-
-The `else` statement follows an `if` statement and provides an alternative code block to execute when the `if` condition is false. The `else if` statement allows you to specify additional conditions to check.
-
-```javascript
+// If-else if-else statement
 if (condition1) {
 	// Code to execute if condition1 is true
 } else if (condition2) {
-	// Code to execute if condition2 is true
+	// Code to execute if condition1 is false and condition2 is true
 } else {
-	// Code to execute if neither condition1 nor condition2 is true
+	// Code to execute if both condition1 and condition2 are false
 }
 ```
 
-These control flow structures use Blockly's mutators, which are a visual way to configure conditional blocks in Scrap.
+## Loops: While, Do...While, For (Repeat)
 
-## Looping with while and do ... while
+Loops are essential when you want to repeat a set of instructions multiple times. In Scrap, you'll find the following loop constructs:
 
-Loops are essential for repetitive tasks and iterative operations. Scrap provides two primary loop structures:
+## While Loop
 
-### while Loop
+Repeats a block of code as long as a specified condition is true.
 
 [[images/while.png]]
 
-The `while` loop repeatedly executes a block of code as long as a specified condition remains true.
-
 ```javascript
 while (condition) {
-	// Code to execute while the condition is true
+	// Code to execute as long as the condition is true
 }
 ```
 
-### do ... while Loop
+Set the condition to **true** to create an infinite loop.
+
+[[images/whileTrue.png]]
+
+## Do...While Loop
+
+Similar to the while loop, but it always executes the code block at least once before checking the condition.
 
 [[images/doWhile.png]]
 
-The `do ... while` loop executes a block of code first and then checks the condition. If the condition is true, it continues to execute the code.
-
 ```javascript
 do {
-	// Code to execute at least once
+	// Code to execute at least once, then checks the condition
 } while (condition);
 ```
 
-## Handling Errors: try, catch, and finally
+## For Loop (Repeat in Scrap)
 
-Error handling is crucial when coding, and Scrap equips you with tools to manage exceptions gracefully:
+Repeats a block of code a specified number of times.
 
-### try, catch, and finally
+[[images/for.png]]
 
-[[images/tryCatch.png]]
+```javascript
+for (let i = 0; i < count; i++) {
+	// Code to repeat 'count' times
+}
+```
 
-The `try` block encloses code that may cause exceptions. If an exception occurs, it's caught by the `catch` block, where you can define how to handle the error. The `finally` block, if provided, executes regardless of whether an exception occurred.
+## Exception Handling: Try, Catch, Finally, and Throw
+
+Exception handling allows you to gracefully manage errors and unexpected situations in your code. Scrap incorporates **try**, **catch**, **finally**, and **throw** blocks for this purpose.
+
+### JavaScript Exception Handling Examples
 
 ```javascript
 try {
@@ -82,22 +88,29 @@ try {
 } catch (error) {
 	// Code to handle the exception
 } finally {
-	// Code that always executes, regardless of exceptions
+	// Code that runs whether there's an exception or not
+}
+
+try {
+	throw "This is a custom error message.";
+} catch (error) {
+	// Handle the custom error
 }
 ```
 
-### throw Statement
-
+[[images/tryCatch.png]]
 [[images/throw.png]]
 
-The `throw` statement allows you to create custom errors and throw them to the `catch` block for handling.
+Note that if you don't need a variable to store the error, you can omit it from the catch block.
+
+[[images/tryCatchNoVar.png]]
 
 ```javascript
-throw "Error message";
+try {
+	// Code that may cause an exception
+} catch {
+	// Code to handle the exception
+}
 ```
 
-> Please note that Scrap doesn't support Error objects, so you should throw strings instead.
-
-These control flow structures ensure your code can gracefully handle errors and continue executing.
-
-As you explore control flow in Scrap, remember that Blockly's mutators help you configure these blocks visually. Whether you're making decisions, looping through data, or handling exceptions, control flow is your trusted guide to creating dynamic and responsive Scrap projects.
+Mastering control flow, as demonstrated with if/else/else if, loops, and exception handling, is essential for crafting robust and dynamic code in Scrap. Use these tools wisely to create complex interactions, handle errors gracefully, and iterate efficiently. Happy coding!
