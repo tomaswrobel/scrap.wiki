@@ -55,7 +55,7 @@ this.whenMouse("clicked", function () {
 
 #### When message
 
-[[images/whenMessage.png]]
+[[images/whenReceiveMessage.png]]
 
 This block is a powerful communication tool between different sprites or even the Stage itself. For instance, if you want one sprite to react to a mouse click on the Stage, the Stage can **broadcast a message**, and any sprite can listen for it. **Broadcast message and wait** is particularly useful when you want code to pause and wait for others to finish their tasks.
 
