@@ -7,35 +7,35 @@ In Scrap, all blocks are connected to "hat" blocks, and events constitute the ma
 ### Event Blocks in Scrap
 #### When loaded 
 
-![whenLoaded](https://github.com/tomas-wrobel/scrap/assets/63869604/198ebed6-92b6-4155-a822-818bda690560)
+[[images/whenLoaded.png]]
 
 This block serves as the entry point for an entity, be it a Sprite or the Stage. It runs after all costumes have been successfully loaded, ensuring it's a safe place to initiate your code.
 
 #### When flag clicked
 
-![whenFlag](https://github.com/tomas-wrobel/scrap/assets/63869604/7a00b1eb-4f3b-41c0-ba94-1ba97a816471)
+[[images/whenFlag.png]]
 
 This event is triggered after you click the green flag. It's important to note that the green flag itself is not present in your code unless you use this block. Unlike Scratch, Scrap users should generally avoid this block in favor of other event triggers.
 
 #### When key pressed
 
-![whenKey](https://github.com/tomas-wrobel/scrap/assets/63869604/cd1bab34-f458-4ed3-aed6-72bfff90ea64)
+[[images/whenKey.png]]
 
 Similar to Scratch, this block executes code when a specified key is pressed. In Scrap, you'll find more options and flexibility with key events.
 
 #### When mouse...
 
-![whenMouse](https://github.com/tomas-wrobel/scrap/assets/63869604/b68e1c8d-6776-4724-a9eb-60c7beac58f2)
+[[images/whenMouse.png]]
 
 These events are self-explanatory, responding to mouse actions within the bounds of the entity.
 
 #### When message
 
-![broadcast](https://github.com/tomas-wrobel/scrap/assets/63869604/d031d832-7d4e-4395-988e-7589256ad705)
+[[images/broadcast.png]]
 
 This block is a powerful communication tool between different sprites or even the Stage itself. For instance, if you want one sprite to react to a mouse click on the Stage, the Stage can broadcast a message, and any sprite can listen for it. Broadcast message and wait is particularly useful when you want code to pause and wait for others to finish their tasks.
 
-![broadcast](https://github.com/tomas-wrobel/scrap/assets/63869604/1ad17ce4-68a6-443d-90bd-e6cacc6d8058)
+[[images/broadcast.png]]
 
 ## Embrace the Event-Driven Approach
 
