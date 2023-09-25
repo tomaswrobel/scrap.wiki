@@ -1,12 +1,12 @@
-## Scrap
-- [[Home]]
-- [[Entities]]
+- Scrap
+  - [[Home]]
+  - [[Entities]]
 
-## Programming Concepts
-- [[Events]]
-- [[Control]]
-- [[Iterables]]
+- Programming Concepts
+  - [[Events]]
+  - [[Control]]
+  - [[Iterables]]
 
-## Categories
-- [[Motion]]
-- [[Looks]]
+- Categories
+  - [[Motion]]
+  - [[Looks]]
