@@ -44,7 +44,7 @@ While Strings and Arrays have distinct use cases and characteristics, they also 
 
 The **for ... of** loop is a powerful tool for iterating through both Strings and Arrays. It allows you to traverse each element in the iterable, executing code for each item.
 
-[[images/foreach.png]]]
+[[images/foreach.png]]
 
 ```javascript
 var myArray;
