@@ -1,6 +1,6 @@
 ## think / say
 
-[[images/bubble.png]]
+[[/images/bubble.png]]
 
 These blocks display a speech bubble with the specified text.
 
@@ -11,7 +11,7 @@ this.say("Hello!");
 
 If you pass an empty string to these blocks, it will destroy the speech bubble:
 
-[[images/bubble-empty.png]]
+[[/images/bubble-empty.png]]
 
 ```javascript
 this.think("");
@@ -20,7 +20,7 @@ this.say("");
 
 ## think for secs / say for secs
 
-[[images/bubble-duration.png]]
+[[/images/bubble-duration.png]]
 
 These blocks display a speech bubble with the specified text for the specified number of seconds.
 
@@ -31,8 +31,8 @@ this.sayWait("Hello!", 2);
 
 ## show / hide
 
-[[images/show.png]]
-[[images/hide.png]]
+[[/images/show.png]]
+[[/images/hide.png]]
 
 These blocks show or hide the sprite.
 
@@ -45,7 +45,7 @@ this.hide();
 
 ## switch costume
 
-[[images/switchCostumeTo.png]]
+[[/images/switchCostumeTo.png]]
 
 This block switches the sprite's costume to the specified costume.
 
@@ -57,7 +57,7 @@ this.switchCostumeTo("scrappy.svg");
 
 ## next costume
 
-[[images/nextCostume.png]]
+[[/images/nextCostume.png]]
 
 This block switches the sprite's costume to the next costume.
 
@@ -69,7 +69,7 @@ this.nextCostume();
 
 ## switch backdrop
 
-[[images/switchBackdropTo.png]]
+[[/images/switchBackdropTo.png]]
 
 This block switches the Stage's backdrop to the specified backdrop.
 
@@ -81,7 +81,7 @@ this.switchBackdropTo("backdrop.svg");
 
 ## next backdrop
 
-[[images/nextBackdrop.png]]
+[[/images/nextBackdrop.png]]
 
 This block switches the Stage's backdrop to the next backdrop.
 
@@ -93,7 +93,7 @@ this.nextBackdrop();
 
 ## change size by
 
-[[images/changeSize.png]]
+[[/images/changeSize.png]]
 
 This block changes the sprite's size by the specified number of percent.
 
@@ -105,7 +105,7 @@ this.changeSize(10);
 
 ## set size to
 
-[[images/setSize.png]]
+[[/images/setSize.png]]
 
 This block sets the sprite's size to the specified percent.
 
@@ -117,11 +117,11 @@ this.setSize(100);
 
 ## Graphic Effects
 
-[[images/getEffect.png]]
+[[/images/getEffect.png]]
 
-[[images/setEffect.png]]
+[[/images/setEffect.png]]
 
-[[images/changeEffect.png]]
+[[/images/changeEffect.png]]
 
 These blocks get, set, or change the specified graphic effect by the specified amount.
 
@@ -138,7 +138,7 @@ effect = this.effects["color"];
 
 ## visible?
 
-[[images/showing.png]]
+[[/images/showing.png]]
 
 This block returns true if the sprite is visible and false if it is hidden.
 

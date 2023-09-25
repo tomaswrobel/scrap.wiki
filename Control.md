@@ -2,7 +2,7 @@
 
 The **if** block is your go-to tool for creating conditional statements in Scrap. It allows you to execute specific code blocks based on conditions. Here's how to use it:
 
-[[images/if.png]]
+[[/images/if.png]]
 
 ### Block Functionality
 
@@ -18,7 +18,7 @@ if (condition) {
 
 The **else** block is used in conjunction with the **if** block to create conditional statements. When the condition in the **if** block is false, the code within the **else** block is executed.
 
-[[images/else.png]]
+[[/images/else.png]]
 
 ### Block Functionality
 
@@ -36,7 +36,7 @@ if (condition) {
 
 To create more complex decision trees in Scrap, you can use the **else if** block. It allows you to add multiple conditions to be checked sequentially.
 
-[[images/elseif.png]]
+[[/images/elseif.png]]
 
 ### Block Functionality
 
@@ -54,7 +54,7 @@ if (condition1) {
 
 The **while** block is essential for creating loops in Scrap. It enables you to repeat a block of code as long as a specified condition remains true.
 
-[[images/while.png]]
+[[/images/while.png]]
 
 ### Block Functionality
 
@@ -70,7 +70,7 @@ while (condition) {
 
 Similar to the **while** block, the **do ... while** block creates a loop. However, it guarantees that the code block runs at least once before checking the condition.
 
-[[images/doWhile.png]]
+[[/images/doWhile.png]]
 
 ### Block Functionality
 
@@ -86,7 +86,7 @@ do {
 
 In Scrap, the equivalent of a "for" loop is the **repeat** block. It allows you to specify the number of times you want a code block to repeat.
 
-[[images/for.png]]
+[[/images/for.png]]
 
 ### Block Functionality
 
@@ -102,7 +102,7 @@ for (let i = 0; i < numberOfTimes; i++) {
 
 The **try** block is used for exception handling in Scrap. It encloses code that might throw an exception.
 
-[[images/try.png]]
+[[/images/try.png]]
 
 ### Block Functionality
 
@@ -122,7 +122,7 @@ Try blocks require a **catch** or **finally** block to handle the exception.
 
 When an exception occurs within a **try** block, the **catch** block handles it. You can specify how to handle different types of exceptions within **catch** blocks.
 
-[[images/tryCatch.png]]
+[[/images/tryCatch.png]]
 
 ### Block Functionality
 
@@ -140,7 +140,7 @@ try {
 
 The **finally** block is used to execute code regardless of whether an exception was thrown. It's often employed for cleanup operations.
 
-[[images/finally.png]]
+[[/images/finally.png]]
 
 ### Block Functionality
 
@@ -160,7 +160,7 @@ try {
 
 The **throw** block allows you to generate custom exceptions when something unexpected happens in your code.
 
-[[images/throw.png]]
+[[/images/throw.png]]
 
 ### Block Functionality
 

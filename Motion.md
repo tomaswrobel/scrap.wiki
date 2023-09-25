@@ -2,7 +2,7 @@ Motion blocks are used to move and rotate sprites. They are not available for th
 
 ## move
 
-[[images/move.png]]
+[[/images/move.png]]
 
 This block moves the sprite forward by the specified number of steps.
 
@@ -14,7 +14,7 @@ It's important to note that the sprite will move in the direction it's facing.
 
 ## turn left / turn right
 
-[[images/turn.png]]
+[[/images/turn.png]]
 
 These blocks rotate the sprite by the specified number of degrees.
 
@@ -25,7 +25,7 @@ this.turnRight(15);
 
 ## point in direction
 
-[[images/pointInDirection.png]]
+[[/images/pointInDirection.png]]
 
 This block rotates the sprite to face the specified direction.
 
@@ -35,7 +35,7 @@ this.pointInDirection(90);
 
 ## point towards
 
-[[images/pointTowards.png]]
+[[/images/pointTowards.png]]
 
 This block rotates the sprite to face the specified sprite.
 
@@ -45,7 +45,7 @@ this.pointTowards(Sprite1);
 
 ## go to
 
-[[images/goTo.png]]
+[[/images/goTo.png]]
 
 This block moves the sprite to the specified position.
 
@@ -55,7 +55,7 @@ this.goTo(0, 0);
 
 ## go towards
 
-[[images/goTowards.png]]
+[[/images/goTowards.png]]
 
 This block moves the sprite towards the specified sprite.
 
@@ -65,7 +65,7 @@ this.goTowards(Scrappy1);
 
 ## glide
 
-[[images/glide.png]]
+[[/images/glide.png]]
 
 This block glides the sprite to the specified position over the specified duration.
 
@@ -75,7 +75,7 @@ this.glide(2, 0, 0);
 
 ## change x / change y
 
-[[images/change.png]]
+[[/images/change.png]]
 
 These blocks move the sprite by the specified number of steps in the x or y direction.
 
@@ -88,7 +88,7 @@ It's important to note that the sprite does not take into account its direction 
 
 ## set x / set y
 
-[[images/set.png]]
+[[/images/set.png]]
 
 These blocks move the sprite to the specified position in the x or y direction.
 

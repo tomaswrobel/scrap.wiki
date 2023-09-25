@@ -44,7 +44,7 @@ While Strings and Arrays have distinct use cases and characteristics, they also 
 
 The **for ... of** loop is a powerful tool for iterating through both Strings and Arrays. It allows you to traverse each element in the iterable, executing code for each item.
 
-[[images/foreach.png]]
+[[/images/foreach.png]]
 
 ```javascript
 var myArray;
@@ -59,7 +59,7 @@ this.say(""); // Empty string destroys the speech bubble
 
 ### indexOf Method
 
-[[images/indexOf.png]]
+[[/images/indexOf.png]]
 
 The **indexOf** method is available for both Strings and Arrays. It allows you to find the position of a specific element within the iterable.
 
@@ -72,7 +72,7 @@ position = myString.indexOf("S");
 
 ### length Property
 
-[[images/length.png]]
+[[/images/length.png]]
 
 The **length** property provides the number of elements in an iterable, whether it's a String or an Array.
 
@@ -85,7 +85,7 @@ length = myArray.length;
 
 ### slice Method
 
-[[images/slice.png]]
+[[/images/slice.png]]
 
 The **slice** method allows you to extract a portion of an iterable, whether it's a substring from a String or a subarray from an Array.
 
@@ -98,7 +98,7 @@ substring = myString.slice(0, 5);
 
 ### Bracket Notation
 
-[[images/item.png]]
+[[/images/item.png]]
 
 The **bracket notation** is used to access individual elements within an iterable. It's available for both Strings and Arrays.
 

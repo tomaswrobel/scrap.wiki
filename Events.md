@@ -7,7 +7,7 @@ In Scrap, all blocks are connected to "hat" blocks, and events constitute the ma
 ### Event Blocks in Scrap
 #### When loaded 
 
-[[images/whenLoaded.png]]
+[[/images/whenLoaded.png]]
 
 This block serves as the entry point for an entity, be it a Sprite or the Stage. It runs after all costumes have been successfully loaded, ensuring it's a safe place to initiate your code.
 
@@ -19,7 +19,7 @@ this.whenLoaded(function () {
 
 #### When flag clicked
 
-[[images/whenFlag.png]]
+[[/images/whenFlag.png]]
 
 This event is triggered after you click the green flag. It's important to note that the green flag itself is not present in your code unless you use this block. Unlike Scratch, Scrap users should generally avoid this block in favor of other event triggers.
 
@@ -31,7 +31,7 @@ this.whenFlag(function () {
 
 #### When key pressed
 
-[[images/whenKey.png]]
+[[/images/whenKey.png]]
 
 Similar to Scratch, this block executes code when a specified key is pressed. In Scrap, you'll find more options and flexibility with key events.
 
@@ -43,7 +43,7 @@ this.whenKeyPressed("F1", function () {
 
 #### When mouse...
 
-[[images/whenMouse.png]]
+[[/images/whenMouse.png]]
 
 These events are self-explanatory, responding to mouse actions within the bounds of the entity.
 
@@ -55,7 +55,7 @@ this.whenMouse("clicked", function () {
 
 #### When message
 
-[[images/whenReceiveMessage.png]]
+[[/images/whenReceiveMessage.png]]
 
 This block is a powerful communication tool between different sprites or even the Stage itself. For instance, if you want one sprite to react to a mouse click on the Stage, the Stage can **broadcast a message**, and any sprite can listen for it. **Broadcast message and wait** is particularly useful when you want code to pause and wait for others to finish their tasks.
 
@@ -65,7 +65,7 @@ this.whenReceiveMessage("hello", function () {
 });
 ```
 
-[[images/broadcast.png]]
+[[/images/broadcast.png]]
 
 ```javascript
 this.broadcastMessage("hello");
